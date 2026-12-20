@@ -1,4 +1,5 @@
 import { CrosshairSimple } from "@phosphor-icons/react/dist/ssr";
+import { GAME_VERSION } from "@/lib/sensitivity";
 import { ThemeToggle } from "./theme-toggle";
 
 export function Header() {
@@ -14,7 +15,7 @@ export function Header() {
               FF Sensitivity
             </div>
             <div className="mt-1 text-[12.5px] text-[var(--mute)]">
-              OB55, mỗi máy một số riêng
+              {GAME_VERSION}, mỗi máy một số riêng
             </div>
           </div>
         </div>

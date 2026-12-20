@@ -1,5 +1,14 @@
 import type { Phone } from "@/data/phones";
 
+/**
+ * Phiên bản Free Fire hiện tại của site.
+ * OB56 (16/12/2026): Garena không đổi thang độ nhạy 0–200 trong patch notes
+ * chính thức, nên BASE + các công thức DPI bên dưới giữ nguyên từ OB55.
+ * Chỉ khi bật High FPS / Experimental Boost mà tâm thấy lẹ hơn hẳn thì tự
+ * giảm General/Red Dot 3–5 nấc — không bake vào công thức (xem ghi chú ở footer).
+ */
+export const GAME_VERSION = "OB56";
+
 export type SensitivityAxis =
   | "general"
   | "redDot"

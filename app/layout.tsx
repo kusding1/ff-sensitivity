@@ -3,6 +3,7 @@ import { Anton, Be_Vietnam_Pro } from "next/font/google";
 import Script from "next/script";
 import "./globals.css";
 import { ThemeProvider } from "@/components/theme-provider";
+import { GAME_VERSION } from "@/lib/sensitivity";
 
 const display = Anton({
   weight: "400",
@@ -19,9 +20,8 @@ const body = Be_Vietnam_Pro({
 });
 
 export const metadata: Metadata = {
-  title: "FF Sensitivity: độ nhạy Free Fire OB55 theo máy",
-  description:
-    "Lấy số độ nhạy Free Fire OB55 chuẩn theo từng máy Android và iPhone. Chọn máy, bấm phân tích, vô game lụm.",
+  title: `FF Sensitivity: độ nhạy Free Fire ${GAME_VERSION} theo máy`,
+  description: `Lấy số độ nhạy Free Fire ${GAME_VERSION} chuẩn theo từng máy Android và iPhone. Chọn máy, bấm phân tích, vô game lụm.`,
 };
 
 export const viewport: Viewport = {

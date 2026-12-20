@@ -11,6 +11,7 @@ import {
   NativeBanner,
 } from "@/components/ads";
 import { PHONE_COUNT } from "@/lib/phones";
+import { GAME_VERSION } from "@/lib/sensitivity";
 
 export default function Page() {
   return (
@@ -18,7 +19,7 @@ export default function Page() {
       <div className="tactical-bg" aria-hidden />
       <div className="tactical-vignette" aria-hidden />
       <div aria-hidden className="ghost-ob">
-        OB55
+        {GAME_VERSION}
       </div>
       <div className="relative z-10 flex min-h-dvh flex-col">
         <BannerTop />
@@ -42,6 +43,12 @@ export default function Page() {
 
           <footer className="mt-10 border-t border-[var(--line)] pt-6 text-center text-[13px] leading-relaxed text-[var(--mute)]">
             <p>Kho có {PHONE_COUNT} máy, thiếu máy nào nhắn là thêm.</p>
+            <p className="mt-1">
+              {GAME_VERSION}: Garena không đổi thang độ nhạy, bộ số này giữ
+              nguyên như bản trước. Chỉ
+              khi bật High FPS mà tâm thấy lẹ hơn hẳn thì giảm Nhìn Xung
+              Quanh và Red Dot 3–5 nấc; máy nóng tụt FPS thì giữ nguyên.
+            </p>
             <p className="mt-1">
               Vô game bắn thử vài trận rồi nhích nhẹ cho hợp tay.
             </p>

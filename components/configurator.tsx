@@ -14,6 +14,7 @@ import { Reveal } from "@/components/reveal";
 import { SensitivityDisplay } from "@/components/sensitivity-display";
 import { searchPhones, type Phone } from "@/lib/phones";
 import {
+  GAME_VERSION,
   computeSensitivity,
   suggestFireButton,
   suggestMinTouchSize,
@@ -155,7 +156,7 @@ export function Configurator() {
         <div className="p-6 pt-7 md:p-8 md:pt-9">
           <span className="eyebrow-chip">
             <span className="dot" aria-hidden />
-            OB55, mùa mới nhất
+            {GAME_VERSION}, mùa mới nhất
           </span>
           <h1 className="font-poster mt-4 text-[42px] leading-[0.95] md:text-[52px]">
             Độ nhạy + DPI
